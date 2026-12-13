@@ -109,6 +109,13 @@ a:focus-visible { outline: 3px solid #F4721E; outline-offset: 5px; border-radius
 .contact-inner { max-width: 730px; }
 .contact-inner h2 { margin-bottom: 20px; }
 .contact-inner > p:not(.section-label) { color: #4D6080; font-size: 1.05rem; line-height: 1.7; margin-bottom: 28px; }
+.github-profile { display: flex; align-items: center; gap: 16px; width: min(100%, 440px); min-height: 98px; margin: 0 auto 28px; padding: 17px 20px; border: 1px solid #9AA7BA; border-radius: 12px; background: #F7EEE6; text-align: left; }
+.github-profile-avatar { flex: none; width: 60px; height: 60px; border: 2px solid #4D6080; border-radius: 50%; }
+.github-profile-details { min-width: 0; }
+.github-profile-kicker { display: block; color: #4D6080; font-size: .72rem; font-weight: 700; letter-spacing: .08em; }
+.github-profile-details strong { display: block; margin-top: 5px; overflow-wrap: anywhere; }
+.github-profile-details p, .github-profile-message { margin: 4px 0 0; color: #4D6080; font-size: .9rem; line-height: 1.5; }
+.github-profile-message a { color: #263954; text-decoration: underline; text-decoration-color: #F4721E; text-underline-offset: 3px; }
 .site-footer { border-top: 1px solid #9AA7BA; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 85px; font-size: .9rem; font-weight: 700; }
 .footer-name, .footer-inner > span:last-child { color: #4D6080; font-weight: 500; }
@@ -137,6 +144,8 @@ a:focus-visible { outline: 3px solid #F4721E; outline-offset: 5px; border-radius
   .skills-grid { gap: 10px; }
   .skill-card { min-height: 160px; padding: 18px; }
   .project-body > p:not(.project-number) { min-height: 0; }
+  .github-profile { padding: 14px; }
+  .github-profile-avatar { width: 52px; height: 52px; }
   .footer-inner { align-items: flex-start; flex-direction: column; justify-content: center; gap: 5px; padding-block: 20px; }
 }
 
