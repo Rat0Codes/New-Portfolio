@@ -65,7 +65,7 @@ Os projetos mostrados atualmente são **Pokédex Studio** e **Carrinho de papela
 
 `GitHubProfile.jsx` faz uma requisição `GET` para `https://api.github.com/users/Rat0Codes` quando o componente aparece. `useEffect` inicia a consulta, `fetch` recebe os dados em JSON e `useState` guarda o perfil e o estado da consulta. O cartão mostra nome, foto e quantidade de repositórios públicos. Enquanto carrega, exibe uma mensagem; se a API falhar ou atingir seu limite de requisições, oferece um link direto para o GitHub.
 
-A consulta usa somente informações públicas e não precisa de token. O `AbortController` cancela a requisição se o componente sair da tela. A API e seus limites estão documentados em [GitHub: Get a user](https://docs.github.com/en/rest/users/users#get-a-user) e [GitHub: limites da API REST](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api).
+A consulta usa somente informações públicas e não precisa de token. O `AbortController` cancela a requisição se o componente for desmontado. A API e seus limites estão documentados em [GitHub: Get a user](https://docs.github.com/en/rest/users/users#get-a-user) e [GitHub: limites da API REST](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api).
 
 ## Visual e acessibilidade
 
